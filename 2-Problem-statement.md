@@ -46,7 +46,7 @@ Need a automatic light on of system
 
 2.3.1 problem Definition version A
 -----------------------------------
-An automatic light should be cover an area of 200 Sqft and if we use it we should be safe from it.
+An automatic light should be cover an area of 200 Sqft. and if we use it we should be safe from it.
 as this equipment should not give us more electricity bill. It should be able to be used by Bluetooth
 control and it should be waterproof. 
 
