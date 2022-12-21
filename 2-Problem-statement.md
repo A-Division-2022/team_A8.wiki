@@ -13,7 +13,7 @@ Need a automatic light on of system
 |2.|Where can object be attached| Hall, kitchen, parking area, bedroom , bathroom| constraint|
 |3.|What should be the budget of the project| INR 15000 is for the project and INR 3500 prototype.| constraint|
 |4.|What should be the size and shape of the light| shape and size of the bulb area.| objective|
-|5.|How do want it work.| the light has to get on automatically and manually 
+|5.|How do want it work.| the light has to get on automatically and manually| objective| 
 |6.|Do you need it be opperated during day and night| It has to work both time day and night| Function|
 |7.|What sort of sensor do you want to have | Portable control| Objective|
 |8.|Which colour light you need to have| White, pink, blue, red, etc...|Constraints|
