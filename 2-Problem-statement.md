@@ -79,6 +79,6 @@ we should be able to use this device automatically or manually and it should be 
 --------------------------------
 An automatic light should be cover an area of 200 Sqft and if we use it we should be safe from it.
 as this equipment should not give us more electricity bill. It should be able to be used by Bluetooth
-control and it should be waterproof. Prototype also should be completed in three months and we should be able to assemble this thing anywhere it is a project costing 15 thousand and it should be prototype within 35000 cost. we should be able to use this device automatically or manually and it should be used twice a day i.e day time and night time.
+control and it should be waterproof. Prototype also should be completed in three months and we should be able to assemble this thing anywhere it is a project costing 15 thousand and it should be prototype within 3500 cost. we should be able to use this device automatically or manually and it should be used twice a day i.e day time and night time.
 
 
